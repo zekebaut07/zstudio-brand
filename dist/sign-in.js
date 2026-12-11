@@ -1,6 +1,6 @@
 import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
-import { STUDIO_EMAIL, STUDIO_NAME } from "./studio";
-import { StudioTile } from "./tile";
+import { STUDIO_EMAIL, STUDIO_NAME } from "./studio.js";
+import { StudioTile } from "./tile.js";
 /** The horizontal logo: the tile, then the name. */
 export function StudioLogo({ name = STUDIO_NAME, className, tileClassName, nameClassName, }) {
     return (_jsxs("span", { "data-studio-logo": "", className: className, children: [_jsx(StudioTile, { ...(tileClassName ? { className: tileClassName } : {}) }), _jsx("span", { className: nameClassName, children: name })] }));

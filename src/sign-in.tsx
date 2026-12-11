@@ -3,8 +3,8 @@
 // and its own words where it has a words editor.
 
 import type { ReactNode } from "react";
-import { STUDIO_EMAIL, STUDIO_NAME } from "./studio";
-import { StudioTile } from "./tile";
+import { STUDIO_EMAIL, STUDIO_NAME } from "./studio.js";
+import { StudioTile } from "./tile.js";
 
 /** The horizontal logo: the tile, then the name. */
 export function StudioLogo({

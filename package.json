@@ -1,6 +1,6 @@
 {
   "name": "@zstudio/brand",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Z.STUDIO's shared brand pieces for its apps and tools: the tile, the horizontal logo, the sign-in shell's shared lines, brand colors and studio details.",
   "license": "UNLICENSED",
   "type": "module",

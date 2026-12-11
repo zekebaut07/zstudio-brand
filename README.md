@@ -17,7 +17,7 @@ Next: the animated mark (v0.2).
 ## Install
 
 ```bash
-npm install github:zekebaut07/zstudio-brand#v0.1.0
+npm install github:zekebaut07/zstudio-brand#v0.1.1
 ```
 
 An app picks up a change when it moves to a new tag.
