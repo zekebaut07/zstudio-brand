@@ -1,0 +1,30 @@
+{
+  "name": "@zstudio/brand",
+  "version": "0.1.0",
+  "description": "Z.STUDIO's shared brand pieces for its apps and tools: the tile, the horizontal logo, the sign-in shell's shared lines, brand colors and studio details.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "check": "npm run build && npm test && git diff --exit-code dist"
+  },
+  "peerDependencies": {
+    "react": ">=19"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "typescript": "5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
